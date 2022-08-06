@@ -2,4 +2,4 @@
 
 Hola mundo
 
-### para mayor informacion contactrame aqui
+### para mayor informacion [Escribame aquei](Inatalaciones)
